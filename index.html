@@ -1,0 +1,313 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIER - A Psychological Thriller</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1a3e 50%, #0f1419 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: relative;
+            z-index: 1;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 2px solid rgba(255, 140, 0, 0.3);
+            background: rgba(10, 14, 39, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            letter-spacing: 8px;
+            color: #ff8c00;
+            text-shadow: 0 0 20px rgba(255, 140, 0, 0.5);
+            margin-bottom: 15px;
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { text-shadow: 0 0 20px rgba(255, 140, 0, 0.5); }
+            50% { text-shadow: 0 0 40px rgba(255, 140, 0, 0.8); }
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            color: #b0b0ff;
+            font-style: italic;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        main {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section {
+            margin-bottom: 70px;
+            background: rgba(20, 20, 40, 0.6);
+            padding: 50px;
+            border-left: 4px solid #ff8c00;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(255, 140, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        section:hover {
+            box-shadow: 0 12px 48px rgba(255, 140, 0, 0.2);
+            transform: translateX(5px);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #ff8c00;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            border-bottom: 2px solid rgba(255, 140, 0, 0.4);
+            padding-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: #b0b0ff;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 20px;
+            line-height: 1.9;
+            font-size: 1.05rem;
+            color: #d0d0d0;
+        }
+
+        .highlight {
+            color: #ff8c00;
+            font-weight: 600;
+        }
+
+        .quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #b0b0ff;
+            border-left: 4px solid #ff8c00;
+            padding-left: 25px;
+            margin: 30px 0;
+            line-height: 1.8;
+        }
+
+        .plot-points {
+            display: grid;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .point {
+            background: rgba(255, 140, 0, 0.05);
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 3px solid #ff8c00;
+            transition: all 0.3s ease;
+        }
+
+        .point:hover {
+            background: rgba(255, 140, 0, 0.1);
+            transform: translateX(8px);
+        }
+
+        .point strong {
+            color: #ff8c00;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .themes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .theme-card {
+            background: linear-gradient(135deg, rgba(255, 140, 0, 0.1) 0%, rgba(176, 176, 255, 0.1) 100%);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 140, 0, 0.3);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .theme-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(255, 140, 0, 0.2);
+            border-color: #ff8c00;
+        }
+
+        .theme-card h3 {
+            margin-top: 0;
+            color: #ff8c00;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 2px solid rgba(255, 140, 0, 0.3);
+            color: #888;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 1.8rem; }
+            section { padding: 30px 20px; }
+            main { padding: 40px 15px; }
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #ff8c00, transparent);
+            margin: 40px 0;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>LIER</h1>
+        <p class="tagline">A Story of Truth, Deception, and Redemption</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>The Premise</h2>
+            <p>
+                A high school boy has lived his entire life with an unwavering commitment to truth. 
+                Yet paradoxically, he is <span class="highlight">constantly accused of lying</span>—branded 
+                as a liar at every turn, despite never having uttered a false word.
+            </p>
+            <p class="quote">
+                "The cruelest irony: to speak only truth and be believed by no one."
+            </p>
+            <p>
+                Isolated from his peers, labeled as a troublemaker, and consumed by despair, he exists 
+                as a ghost in his own classroom. Then, everything changes. He discovers an extraordinary ability 
+                dormant within him since birth—the power to perceive the <span class="highlight">subtle essence of deception</span> 
+                in others, to sense the lies that permeate human interaction. Armed with this ability, he embarks 
+                on a journey that transforms him from an outcast into something far more dangerous: a living lie detector.
+            </p>
+        </section>
+
+        <div class="divider"></div>
+
+        <section>
+            <h2>The Journey</h2>
+            <div class="plot-points">
+                <div class="point">
+                    <strong>⚠ The Awakening</strong>
+                    A news report shatters his world, and he realizes he can sense deception. 
+                    Through disciplined training—sensory deprivation and meditation—he hones an ability 
+                    he never knew existed.
+                </div>
+                <div class="point">
+                    <strong>🚨 The Tragedy</strong>
+                    He discovers a murder plot among his classmates and attempts to prevent it. 
+                    Instead, he's accused of attempted murder and imprisoned, branded a criminal.
+                </div>
+                <div class="point">
+                    <strong>🔍 The Redemption</strong>
+                    From his jail cell, he impresses authorities with his uncanny ability to detect lies. 
+                    They offer him a choice: help solve cases to reduce his sentence.
+                </div>
+                <div class="point">
+                    <strong>🎯 The Truth</strong>
+                    Working with the police, he solves critical cases and proves his innocence. 
+                    His gift transforms from a curse into his greatest asset.
+                </div>
+                <div class="point">
+                    <strong>👥 The Reunion</strong>
+                    He contacts his only true friend from private school and proposes a partnership. 
+                    Together, they establish their own detective agency, solving cases as equals.
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section>
+            <h2>Central Themes</h2>
+            <div class="themes">
+                <div class="theme-card">
+                    <h3>Truth vs. Deception</h3>
+                    <p>The paradox of a truth-teller living in a world that doesn't believe him, and his journey to expose the lies that bind society together.</p>
+                </div>
+                <div class="theme-card">
+                    <h3>Isolation & Connection</h3>
+                    <p>From loneliness and despair to finding one true friend—the transformative power of genuine human connection.</p>
+                </div>
+                <div class="theme-card">
+                    <h3>Power & Responsibility</h3>
+                    <p>Discovering superhuman abilities and learning to use them not for revenge, but for justice.</p>
+                </div>
+                <div class="theme-card">
+                    <h3>Redemption</h3>
+                    <p>A journey from social death to becoming a hero—proving that one's past does not define one's future.</p>
+                </div>
+                <div class="theme-card">
+                    <h3>The Human Truth</h3>
+                    <p>An exploration of why humanity embraces comfortable lies over uncomfortable truths.</p>
+                </div>
+                <div class="theme-card">
+                    <h3>Awakening</h3>
+                    <p>A spiritual and psychological awakening—transcending victimhood to discover one's true purpose.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section>
+            <h2>Why This Story Matters</h2>
+            <p>
+                <span class="highlight">LIER</span> is more than a detective thriller. It's a profound meditation 
+                on the human condition: our relationship with truth, our capacity for cruelty toward the misunderstood, 
+                and our potential for transformation.
+            </p>
+            <p>
+                At its heart, it asks: <em>"What would you become if no one believed in you—and then, 
+                what would you do once you finally believed in yourself?"</em>
+            </p>
+            <p>
+                This is a story about a boy who was never believed, until the truth became impossible to ignore.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>✦ A tale of truth, deception, and the power to discern the difference ✦</p>
+    </footer>
+</body>
+</html>
